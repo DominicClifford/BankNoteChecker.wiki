@@ -1,6 +1,6 @@
 # Welcome to KNOW YOUR NOTES
 
-Know Your Notes is the all in one UK bank note security feature app
+Know Your Notes is the all in one UK bank note security checking app
 
 ## About
 
